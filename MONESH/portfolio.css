@@ -1,0 +1,290 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #10101a;
+    color: #fff;
+}
+
+header {
+    background: #161625;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 26px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.logo span, .section-title span {
+    color: #00e5ff;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    transition: .3s;
+}
+
+.menu a:hover {
+    color: #00e5ff;
+}
+
+.menu-btn {
+    display: none;
+    color: white;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.home {
+    min-height: 90vh;
+    padding: 70px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hello {
+    color: #00e5ff;
+    letter-spacing: 4px;
+}
+
+.home h1 {
+    font-size: clamp(40px, 6vw, 65px);
+    margin: 10px 0;
+}
+
+.home h2 {
+    font-size: 25px;
+    color: #00e5ff;
+}
+
+.description {
+    max-width: 550px;
+    color: #bbb;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+.profile img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #00e5ff;
+    box-shadow: 0 0 35px #00e5ff55;
+}
+
+.btn {
+    display: inline-block;
+    background: #00e5ff;
+    color: #10101a;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px #00e5ff80;
+}
+
+.secondary {
+    background: transparent;
+    color: #00e5ff;
+    border: 2px solid #00e5ff;
+    margin-left: 10px;
+}
+
+.section {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 38px;
+    margin-bottom: 40px;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: auto;
+    line-height: 2;
+}
+
+.about-content h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    color: #bbb;
+    margin-bottom: 25px;
+}
+
+.skills-container {
+    max-width: 700px;
+    margin: auto;
+}
+
+.skill {
+    background: #202033;
+    border-left: 4px solid #00e5ff;
+    padding: 18px;
+    margin: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 8px;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: #202033;
+    padding: 35px 20px;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #00e5ff30;
+}
+
+.project-card h3 {
+    color: #00e5ff;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #bbb;
+    margin-bottom: 20px;
+}
+
+.project-card a {
+    color: #00e5ff;
+    text-decoration: none;
+}
+
+#contact form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#contact input,
+#contact textarea {
+    background: #202033;
+    color: white;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 15px;
+    outline: none;
+    resize: vertical;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    border-color: #00e5ff;
+}
+
+#contact button {
+    align-self: center;
+}
+
+footer {
+    background: #161625;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+
+@media (max-width: 768px) {
+    .menu-btn {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 70px;
+        right: 5%;
+        left: 5%;
+        background: #202033;
+        padding: 25px;
+        flex-direction: column;
+        text-align: center;
+        border-radius: 10px;
+    }
+
+    .menu.active {
+        display: flex;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .profile img {
+        width: 230px;
+        height: 230px;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    .home h2 {
+        font-size: 20px;
+    }
+
+    .buttons {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .secondary {
+        margin-left: 0;
+    }
+}
